@@ -147,7 +147,7 @@ export default function Systems() {
             </div>
             <div className="cs-bento-grid">
               {/* AI Automation — large panel */}
-              <div className="cs-glass-panel cs-gs-reveal" style={{ gridColumn: 'span 8' }}>
+              <div className="cs-glass-panel cs-bento-large cs-gs-reveal">
                 <div
                   className="cs-panel-bg"
                   style={{ backgroundImage: 'url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0ZqwDluUXPdooVaASFV_OONdlWMOxJSUCpNwabKGib5hizAD_CnDDmBPskMvOYomwPDN3z8Q4PowlSQepztAaxjTmqcsWfVqLVSJPqEA9mtrSxW4VgxFqrsid0fS5RnGxKKthZQZDYg56yBOIxg4q85W_u6ijIVLQTFRQx53-lpwUzubGh_vNtZt8XQf5Mqlz7C6dwnGY7k8xT_uE8gFi4HDWxuHnKPzQKN5Zgvktyc3w_rvmmFEZfDC5rBFOSsW4mpF4Bb5-ECA")' }}
@@ -161,7 +161,7 @@ export default function Systems() {
               </div>
 
               {/* Web Systems — small panel */}
-              <div className="cs-glass-panel cs-gs-reveal" style={{ gridColumn: 'span 4' }}>
+              <div className="cs-glass-panel cs-bento-small cs-gs-reveal">
                 <div
                   className="cs-panel-bg"
                   style={{ backgroundImage: 'url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-NoZcHfxT5SptA0pfBXvM-plohlknspHXkBbGeDrCpotZd_SEqrzcR6WuP2TRZbkSCTH6_anmHpQ6B8NkxUwMRknOesKuWcwJW6lkxh3HqPLU4rBzAdG_qX88LHGgBsm3mEnRgBobu69E_tZtB2EHs098juuDr30C33qT2tqWxwVu97rlgWSzIEAT3Lt1StSrna5bWcSHgOF_z2wt3q78GGZJ1T-FEw5NodS4fXJn1bGdW_HswvtI4ANt-AtxfScRmMntttpEhQ4")' }}
@@ -175,7 +175,7 @@ export default function Systems() {
               </div>
 
               {/* Video & Photo Production — full-width panel */}
-              <div className="cs-glass-panel cs-bento-full cs-gs-reveal" style={{ gridColumn: 'span 12' }}>
+              <div className="cs-glass-panel cs-bento-full cs-gs-reveal">
                 <div
                   className="cs-panel-bg"
                   style={{ backgroundImage: 'url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbHMGmm27xOPw7jElWlS-XrJtXnmExvVa0Ags9RST5zsCJThbfgd9HE5i-94rCB46gh9kdvoLI2vIc3dnzHicSF2UnJbI_f-DnZg90b2l9WC14SG0cGCoC6tHPWtBOjVopHXGv-ecRbrplsrYt7fcZrWs1a6n5AZxUksHfjndYSHKDm4IAXF-hGytQR9QBLsbl3ha9lxAwMTKUs6L5BQFGalc77xd01KFxPNQlZ3JVrm9K-wtSS5j6MRl8c_vTiGpyDJjWG7s0Ni8")' }}
@@ -230,7 +230,7 @@ export default function Systems() {
               ].map((f) => (
                 <div className="cs-feature-card cs-gs-reveal" key={f.title}>
                   <div className="cs-feature-icon">
-                    <span className="material-symbols-outlined" style={{ fontSize: '24px', color: '#000' }}>{f.icon}</span>
+                    <span className="material-symbols-outlined" style={{ fontSize: '24px' }}>{f.icon}</span>
                   </div>
                   <div className="cs-feature-content">
                     <h4 className="cs-feature-title">{f.title}</h4>
@@ -256,7 +256,7 @@ export default function Systems() {
                 <div className="cs-contact-info">
                   <div className="cs-contact-info-card">
                     <div className="cs-contact-info-icon">
-                      <span className="material-symbols-outlined" style={{ color: '#000' }}>mail</span>
+                      <span className="material-symbols-outlined">mail</span>
                     </div>
                     <div>
                       <p className="cs-contact-info-label">Inquiries</p>
@@ -265,7 +265,7 @@ export default function Systems() {
                   </div>
                   <div className="cs-contact-info-card">
                     <div className="cs-contact-info-icon">
-                      <span className="material-symbols-outlined" style={{ color: '#000' }}>location_on</span>
+                      <span className="material-symbols-outlined">location_on</span>
                     </div>
                     <div>
                       <p className="cs-contact-info-label">Headquarters</p>
@@ -274,7 +274,7 @@ export default function Systems() {
                   </div>
                   <div className="cs-contact-info-card">
                     <div className="cs-contact-info-icon">
-                      <span className="material-symbols-outlined" style={{ color: '#000' }}>tag</span>
+                      <span className="material-symbols-outlined">tag</span>
                     </div>
                     <div>
                       <p className="cs-contact-info-label">Instagram</p>

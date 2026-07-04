@@ -5,7 +5,7 @@ import { ArrowUpRight, Calendar, CheckCircle2, BookOpen } from 'lucide-react'
 
 export default function ProductsSection() {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-100px' })
+  const inView = useInView(ref, { once: true, margin: '-50px' })
 
   const features = [
     'Smart daily scheduling',
@@ -23,7 +23,7 @@ export default function ProductsSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="mb-16"
+          className="mb-10 sm:mb-16"
         >
           <span className="text-sm font-medium text-[var(--accent-color)] tracking-wide uppercase mb-2 block">
             Core Product

@@ -89,8 +89,8 @@
 }
 
 .cs-page .cs-ambient-blob:nth-child(1) {
-    width: 600px;
-    height: 600px;
+    width: min(600px, 80vw);
+    height: min(600px, 80vw);
     background: rgba(0, 0, 0, 0.04);
     top: -10%;
     left: -5%;
@@ -98,8 +98,8 @@
 }
 
 .cs-page .cs-ambient-blob:nth-child(2) {
-    width: 500px;
-    height: 500px;
+    width: min(500px, 70vw);
+    height: min(500px, 70vw);
     background: rgba(0, 0, 0, 0.03);
     bottom: -10%;
     right: -5%;
@@ -107,8 +107,8 @@
 }
 
 .cs-page .cs-ambient-blob:nth-child(3) {
-    width: 450px;
-    height: 450px;
+    width: min(450px, 60vw);
+    height: min(450px, 60vw);
     background: rgba(0, 0, 0, 0.03);
     top: 40%;
     left: 30%;
@@ -209,6 +209,7 @@
    ============================================================ */
 .cs-page .cs-hero {
     min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -327,8 +328,12 @@
     display: grid;
     grid-template-columns: repeat(12, 1fr);
     gap: 24px;
-    grid-auto-rows: 300px;
+    grid-auto-rows: minmax(300px, auto);
 }
+
+.cs-page .cs-bento-large { grid-column: span 8; }
+.cs-page .cs-bento-small { grid-column: span 4; }
+.cs-page .cs-bento-full { grid-column: span 12; }
 
 .cs-page .cs-glass-panel {
     background: var(--cs-bg-glass);
@@ -670,6 +675,8 @@
     font-weight: 400;
     color: var(--cs-text-primary);
     line-height: 1.6;
+    word-break: break-word;
+    overflow-wrap: break-word;
 }
 
 .cs-page .cs-contact-form {
@@ -813,7 +820,7 @@
    ============================================================ */
 .cs-page .cs-final-cta {
     text-align: center;
-    padding: var(--cs-section-pad) 48px;
+    padding: var(--cs-section-pad) clamp(16px, 5vw, 48px);
     max-width: var(--cs-content-max);
     margin: 0 auto;
 }
@@ -846,7 +853,7 @@
    ============================================================ */
 .cs-page .cs-site-footer {
     width: 100%;
-    padding: 120px 48px;
+    padding: clamp(48px, 8vw, 120px) clamp(16px, 5vw, 48px);
     border-top: 1px solid var(--cs-border-default);
     background: #2d3133;
     color: #eff1f3;
@@ -905,9 +912,17 @@
    GSAP ANIMATION DEFAULTS
    ============================================================ */
 .cs-page .cs-gs-reveal {
-    opacity: 0;
-    transform: translateY(40px);
     will-change: opacity, transform;
+}
+
+/* CSS fallback: if GSAP hasn't initialized after 2s, show content anyway */
+@keyframes csGsapFallback {
+    to { opacity: 1; transform: none; }
+}
+
+.cs-page .cs-gs-reveal {
+    animation: csGsapFallback 0.6s ease forwards;
+    animation-delay: 0.3s;
 }
 
 @keyframes csFadeUp {
@@ -927,11 +942,13 @@
 
     .cs-page .cs-bento-grid {
         grid-template-columns: repeat(2, 1fr);
-        grid-auto-rows: 280px;
+        grid-auto-rows: minmax(280px, auto);
     }
 
+    .cs-page .cs-bento-large,
+    .cs-page .cs-bento-small,
     .cs-page .cs-bento-full {
-        grid-column: span 2 !important;
+        grid-column: span 2;
     }
 
     .cs-page .cs-feature-grid {
@@ -950,33 +967,58 @@
         font-size: 48px;
     }
 
+    .cs-page .cs-section-header {
+        margin-bottom: 48px;
+    }
+
     .cs-page .cs-section-title {
         font-size: 36px;
+    }
+
+    .cs-page .cs-section-desc {
+        font-size: 16px;
     }
 
     .cs-page .cs-contact-form {
         border-radius: var(--cs-radius-md);
         padding: 40px;
     }
+
+    .cs-page .cs-footer-inner {
+        gap: 24px;
+    }
+
+    /* Reduce ambient blob blur on tablet for performance */
+    .cs-page .cs-ambient-blob {
+        filter: blur(80px);
+    }
 }
 
 /* Mobile */
 @media (max-width: 768px) {
-    .cs-page .cs-bento-grid {
-        grid-template-columns: 1fr;
-        grid-auto-rows: 260px;
+    .cs-page .cs-section {
+        padding: var(--cs-section-pad) 20px;
     }
 
-    .cs-page .cs-bento-full {
-        grid-column: span 1 !important;
+    .cs-page .cs-bento-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: minmax(220px, auto);
+        gap: 16px;
     }
 
     .cs-page .cs-glass-panel {
         grid-column: span 1 !important;
+        padding: 24px;
     }
 
     .cs-page .cs-feature-grid {
         grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .cs-page .cs-feature-card {
+        padding: 24px 20px;
+        gap: 16px;
     }
 
     .cs-page .cs-process-stepper {
@@ -994,60 +1036,164 @@
         max-width: 320px;
     }
 
+    .cs-page .cs-step-desc {
+        max-width: 280px;
+    }
+
     .cs-page .cs-form-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
     }
 
     .cs-page .cs-hero {
         padding: 120px 16px 60px;
         min-height: auto;
+        min-height: unset;
     }
 
     .cs-page .cs-hero-headline {
-        font-size: 40px;
+        font-size: 36px;
         letter-spacing: -0.02em;
     }
 
-    .cs-page .cs-contact-form {
-        border-radius: var(--cs-radius-sm);
-        padding: 28px 20px;
+    .cs-page .cs-hero-sub {
+        font-size: 16px;
+        margin-top: 20px;
     }
 
-    .cs-page .cs-site-footer {
-        padding: 60px 16px;
+    .cs-page .cs-hero-ctas {
+        margin-top: 32px;
+        gap: 12px;
     }
 
-    .cs-page .cs-footer-inner {
-        flex-direction: column;
-        text-align: center;
+    .cs-page .cs-section-header {
+        margin-bottom: 36px;
     }
 
     .cs-page .cs-section-title {
         font-size: 28px;
     }
+
+    .cs-page .cs-section-desc {
+        font-size: 15px;
+    }
+
+    .cs-page .cs-contact-layout {
+        gap: 24px;
+    }
+
+    .cs-page .cs-contact-info-card {
+        padding: 20px;
+    }
+
+    .cs-page .cs-contact-info-value {
+        font-size: 15px;
+    }
+
+    .cs-page .cs-contact-form {
+        border-radius: var(--cs-radius-sm);
+        padding: 24px 16px;
+    }
+
+    .cs-page .cs-form-input {
+        padding: 14px 18px;
+        font-size: 15px;
+    }
+
+    .cs-page .cs-footer-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .cs-page .cs-footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    /* Reduce blur for better mobile performance */
+    .cs-page .cs-ambient-blob {
+        filter: blur(60px);
+        opacity: 0.3;
+    }
+
+    .cs-page .cs-btn {
+        padding: 14px 24px;
+        font-size: 13px;
+    }
+
+    .cs-page .cs-panel-title {
+        font-size: 20px;
+    }
+
+    .cs-page .cs-panel-desc {
+        font-size: 14px;
+    }
 }
 
 @media (max-width: 480px) {
-    .cs-page .cs-hero-headline {
-        font-size: 32px;
+    .cs-page .cs-section {
+        padding: var(--cs-section-pad) 12px;
     }
 
-    .cs-page .cs-section {
-        padding: var(--cs-section-pad) 16px;
+    .cs-page .cs-hero {
+        padding: 100px 12px 48px;
+    }
+
+    .cs-page .cs-hero-headline {
+        font-size: 30px;
+    }
+
+    .cs-page .cs-hero-sub {
+        font-size: 15px;
+        margin-top: 16px;
+    }
+
+    .cs-page .cs-section-header {
+        margin-bottom: 28px;
+    }
+
+    .cs-page .cs-section-title {
+        font-size: 24px;
+    }
+
+    .cs-page .cs-glass-panel {
+        padding: 20px;
+    }
+
+    .cs-page .cs-contact-form {
+        padding: 20px 12px;
+    }
+
+    .cs-page .cs-form-grid {
+        gap: 16px;
+    }
+
+    .cs-page .cs-bento-grid {
+        grid-auto-rows: minmax(200px, auto);
     }
 }
 
 @media (max-width: 375px) {
     .cs-page .cs-hero-headline {
-        font-size: 28px;
+        font-size: 26px;
     }
 
     .cs-page .cs-hero-sub {
-        font-size: 1rem;
+        font-size: 14px;
     }
 
     .cs-page .cs-btn {
-        padding: 14px 28px;
-        font-size: 0.85rem;
+        padding: 12px 20px;
+        font-size: 0.8rem;
+    }
+
+    .cs-page .cs-section-title {
+        font-size: 22px;
+    }
+
+    .cs-page .cs-feature-card {
+        padding: 16px;
     }
 }

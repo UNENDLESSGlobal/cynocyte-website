@@ -5,7 +5,7 @@ import { Cpu, FlaskConical, Lightbulb } from 'lucide-react'
 
 export default function AboutSection() {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-100px' })
+  const inView = useInView(ref, { once: true, margin: '-50px' })
 
   const values = [
     {
@@ -32,7 +32,7 @@ export default function AboutSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="max-w-3xl mb-16"
+          className="max-w-3xl mb-10 sm:mb-16"
         >
           <h2
             className="text-3xl sm:text-4xl font-bold text-[var(--text-primary)] mb-4"

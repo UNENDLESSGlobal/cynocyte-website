@@ -22,59 +22,63 @@ export default function Footer() {
             </span>
           </div>
 
-          <div className="flex items-center gap-4">
-            <Link
-              to="/labs"
-              className="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-            >
-              Play Labs
-            </Link>
-            <Link
-              to="/about"
-              className="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-            >
-              About
-            </Link>
-            <Link
-              to="/systems"
-              className="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-            >
-              Cynocyte Systems
-            </Link>
-            <a
-              href="mailto:cynocyte@gmail.com"
-              className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-              aria-label="Email"
-            >
-              <Mail className="w-4 h-4" />
-            </a>
-            <a
-              href="https://www.instagram.com/cynocyte/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-              aria-label="Instagram"
-            >
-              <Instagram className="w-4 h-4" />
-            </a>
-            <a
-              href="https://twitter.com/cynocyte"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-              aria-label="Twitter"
-            >
-              <Twitter className="w-4 h-4" />
-            </a>
-            <a
-              href="https://www.youtube.com/@Cynocyte"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
-              aria-label="YouTube"
-            >
-              <Youtube className="w-4 h-4" />
-            </a>
+          <div className="flex flex-col items-center sm:items-end gap-4">
+            <div className="flex items-center gap-4 flex-wrap justify-center">
+              <Link
+                to="/labs"
+                className="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+              >
+                Play Labs
+              </Link>
+              <Link
+                to="/about"
+                className="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+              >
+                About
+              </Link>
+              <Link
+                to="/systems"
+                className="text-sm text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+              >
+                Cynocyte Systems
+              </Link>
+            </div>
+            <div className="flex items-center gap-3">
+              <a
+                href="mailto:cynocyte@gmail.com"
+                className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                aria-label="Email"
+              >
+                <Mail className="w-4 h-4" />
+              </a>
+              <a
+                href="https://www.instagram.com/cynocyte/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                aria-label="Instagram"
+              >
+                <Instagram className="w-4 h-4" />
+              </a>
+              <a
+                href="https://twitter.com/cynocyte"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                aria-label="Twitter"
+              >
+                <Twitter className="w-4 h-4" />
+              </a>
+              <a
+                href="https://www.youtube.com/@Cynocyte"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-8 h-8 rounded-full glass flex items-center justify-center text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors"
+                aria-label="YouTube"
+              >
+                <Youtube className="w-4 h-4" />
+              </a>
+            </div>
           </div>
         </div>
 

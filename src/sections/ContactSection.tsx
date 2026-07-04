@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom'
 
 export default function ContactSection() {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-100px' })
+  const inView = useInView(ref, { once: true, margin: '-50px' })
 
   return (
     <section id="contact" className="relative py-24 sm:py-32" ref={ref}>

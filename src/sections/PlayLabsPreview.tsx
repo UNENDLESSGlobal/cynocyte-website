@@ -21,7 +21,7 @@ const categoryIcons: Record<string, React.ElementType> = {
 
 export default function PlayLabsPreview() {
   const ref = useRef(null)
-  const inView = useInView(ref, { once: true, margin: '-100px' })
+  const inView = useInView(ref, { once: true, margin: '-50px' })
   const [activeCategory, setActiveCategory] = useState('All')
 
   const filtered = activeCategory === 'All'
