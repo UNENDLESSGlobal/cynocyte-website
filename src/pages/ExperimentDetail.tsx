@@ -198,15 +198,15 @@ export default function ExperimentDetail() {
       <SEO
         title={`${experiment.title} — Cynocyte Play Labs | Cynocyte`}
         description={`${experiment.description} Interactive ${experiment.category} experiment from Cynocyte Play Labs, powered by Cynocyte Systems.`}
-        canonicalUrl={`https://cynocyte.vercel.app/labs/${experiment.id}`}
-        ogImage="https://cynocyte.vercel.app/logos/cynocyte-long-logo-for-dark-theme.png"
+        canonicalUrl={`https://cynocyte.pages.dev/labs/${experiment.id}`}
+        ogImage="https://cynocyte.pages.dev/logos/cynocyte-long-logo-for-dark-theme.png"
         keywords={`${experiment.title}, ${experiment.category}, Cynocyte, Cynocyte Systems, AI experiments, Play Labs, ${experiment.tagline}`}
       />
       <BreadcrumbSchema
         items={[
-          { name: 'Home', url: 'https://cynocyte.vercel.app' },
-          { name: 'Play Labs', url: 'https://cynocyte.vercel.app/labs' },
-          { name: experiment.title, url: `https://cynocyte.vercel.app/labs/${experiment.id}` },
+          { name: 'Home', url: 'https://cynocyte.pages.dev' },
+          { name: 'Play Labs', url: 'https://cynocyte.pages.dev/labs' },
+          { name: experiment.title, url: `https://cynocyte.pages.dev/labs/${experiment.id}` },
         ]}
       />
       <ExperimentStructuredData

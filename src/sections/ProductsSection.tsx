@@ -69,7 +69,7 @@ export default function ProductsSection() {
                 ))}
               </div>
               <a
-                href="https://getrevisit.vercel.app"
+                href="https://revisitapp.pages.dev"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full accent-gradient text-white font-semibold text-sm btn-hover glow-accent"

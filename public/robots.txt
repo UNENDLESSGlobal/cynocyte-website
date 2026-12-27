@@ -6,6 +6,6 @@ Allow: /about
 Allow: /systems
 Allow: /labs/
 # Sitemap location
-Sitemap: https://cynocyte.vercel.app/sitemap.xml
+Sitemap: https://cynocyte.pages.dev/sitemap.xml
 # Crawl-delay for politeness
 Crawl-delay: 1

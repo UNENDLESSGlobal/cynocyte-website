@@ -13,14 +13,14 @@ export default function OrganizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Cynocyte',
-    url: 'https://cynocyte.vercel.app',
-    logo: 'https://cynocyte.vercel.app/logos/cynocyte-long-logo-for-dark-theme.png',
+    url: 'https://cynocyte.pages.dev',
+    logo: 'https://cynocyte.pages.dev/logos/cynocyte-long-logo-for-dark-theme.png',
     description:
       'Cynocyte builds intelligent products and experimental AI platforms, including Cynocyte Play Labs and Revisit.',
     founder: {
       '@type': 'Person',
       name: 'Swarnadeep Mukherjee',
-      url: 'https://cynocyte.vercel.app/about',
+      url: 'https://cynocyte.pages.dev/about',
     },
     parentOrganization: {
       '@type': 'Organization',
@@ -31,13 +31,13 @@ export default function OrganizationSchema() {
       name: 'Cynocyte Systems',
       description:
         'Cynocyte Systems is the interactive computer vision infrastructure division of Cynocyte, powering Play Labs and experimental AI platforms.',
-      url: 'https://cynocyte.vercel.app/systems',
+      url: 'https://cynocyte.pages.dev/systems',
     },
     contactPoint: {
       '@type': 'ContactPoint',
       email: 'cynocyte@gmail.com',
       contactType: 'Customer Support',
-      url: 'https://cynocyte.vercel.app',
+      url: 'https://cynocyte.pages.dev',
     },
     sameAs: [
       'https://twitter.com/cynocyte',

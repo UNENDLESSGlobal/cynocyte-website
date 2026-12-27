@@ -16,12 +16,12 @@ export default function Home() {
       <SEO
         title="Cynocyte"
         description="Cynocyte builds intelligent products and experimental AI platforms. Explore Revisit, the student academic life manager, and Cynocyte Play Labs — 55 browser-based AI experiments. Founded by Swarnadeep Mukherjee under UNENDLESS."
-        canonicalUrl="https://cynocyte.vercel.app"
-        ogImage="https://cynocyte.vercel.app/logos/cynocyte-long-logo-for-dark-theme.png"
+        canonicalUrl="https://cynocyte.pages.dev"
+        ogImage="https://cynocyte.pages.dev/logos/cynocyte-long-logo-for-dark-theme.png"
       />
       <BreadcrumbSchema
         items={[
-          { name: 'Cynocyte', url: 'https://cynocyte.vercel.app' },
+          { name: 'Cynocyte', url: 'https://cynocyte.pages.dev' },
         ]}
       />
       <OrganizationSchema />

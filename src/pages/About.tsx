@@ -15,14 +15,14 @@ export default function About() {
       <SEO
         title="About | Cynocyte"
         description="Cynocyte is a technology company under UNENDLESS, building intelligent products and AI platforms. Learn about Cynocyte Systems, Revisit, and founder Swarnadeep Mukherjee."
-        canonicalUrl="https://cynocyte.vercel.app/about"
-        ogImage="https://cynocyte.vercel.app/logos/cynocyte-long-logo-for-dark-theme.png"
+        canonicalUrl="https://cynocyte.pages.dev/about"
+        ogImage="https://cynocyte.pages.dev/logos/cynocyte-long-logo-for-dark-theme.png"
         keywords="Cynocyte, Cynocyte Systems, Play Labs, AI experiments, computer vision, hand tracking, browser-based AI, MediaPipe, educational AI, swarnadeep mukherjee, cynocyte founder, unendless, revisit app developer"
       />
       <BreadcrumbSchema
         items={[
-          { name: 'Cynocyte', url: 'https://cynocyte.vercel.app' },
-          { name: 'About', url: 'https://cynocyte.vercel.app/about' },
+          { name: 'Cynocyte', url: 'https://cynocyte.pages.dev' },
+          { name: 'About', url: 'https://cynocyte.pages.dev/about' },
         ]}
       />
       <PersonSchema />

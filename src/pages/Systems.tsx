@@ -95,13 +95,13 @@ export default function Systems() {
       <SEO
         title="Systems | Cynocyte"
         description="Cynocyte Systems builds intelligent digital systems, automation infrastructure, and scalable business technology. Engineering-first approach to modern enterprise solutions. A division of Cynocyte under UNENDLESS."
-        canonicalUrl="https://cynocyte.vercel.app/systems"
+        canonicalUrl="https://cynocyte.pages.dev/systems"
         keywords="Cynocyte Systems, intelligent digital systems, automation infrastructure, business technology, website systems, custom digital infrastructure, scalable technology, enterprise automation, Cynocyte, UNENDLESS, Swarnadeep Mukherjee"
       />
       <BreadcrumbSchema
         items={[
-          { name: 'Cynocyte', url: 'https://cynocyte.vercel.app' },
-          { name: 'Systems', url: 'https://cynocyte.vercel.app/systems' },
+          { name: 'Cynocyte', url: 'https://cynocyte.pages.dev' },
+          { name: 'Systems', url: 'https://cynocyte.pages.dev/systems' },
         ]}
       />
       <Navbar />

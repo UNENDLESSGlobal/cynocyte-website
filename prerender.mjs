@@ -4,7 +4,7 @@
  * Generates static HTML files for each route by injecting route-specific
  * <title>, <meta>, and JSON-LD structured data into the built index.html.
  * 
- * No browser or Puppeteer required — works on any CI/CD (including Vercel).
+ * No browser or Puppeteer required — works on any CI/CD (including Cloudflare Pages).
  * Googlebot executes JavaScript natively, so the injected metadata gives
  * crawlers immediate access to SEO-critical signals while React hydrates.
  * 
@@ -17,7 +17,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DIST_DIR = join(__dirname, 'dist');
-const SITE_URL = 'https://cynocyte.vercel.app';
+const SITE_URL = 'https://cynocyte.pages.dev';
 
 // ─── Route Metadata ─────────────────────────────────────────────────────────
 
@@ -256,16 +256,17 @@ function prerender() {
     try {
       const html = injectMetadata(template, route);
 
-      // Determine output path
-      const outputDir = route.path === '/'
-        ? DIST_DIR
-        : join(DIST_DIR, ...route.path.split('/').filter(Boolean));
+      // Determine output path.
+      // Cloudflare Pages serves dist/<route>.html at /<route> with HTTP 200 (no 308 trailing-slash redirect).
+      const outputPath = route.path === '/'
+        ? join(DIST_DIR, 'index.html')
+        : join(DIST_DIR, `${route.path.replace(/^\/+|\/+$/g, '')}.html`);
+      const outputDir = dirname(outputPath);
 
       if (!existsSync(outputDir)) {
         mkdirSync(outputDir, { recursive: true });
       }
 
-      const outputPath = join(outputDir, 'index.html');
       writeFileSync(outputPath, html, 'utf-8');
       successCount++;
 

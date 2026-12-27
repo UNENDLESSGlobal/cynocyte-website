@@ -21,7 +21,7 @@ export default function ExperimentStructuredData({
   number,
   experimentId,
 }: ExperimentStructuredDataProps) {
-  const experimentUrl = `https://cynocyte.vercel.app/labs/${experimentId}`
+  const experimentUrl = `https://cynocyte.pages.dev/labs/${experimentId}`
   
   const structuredData = {
     '@context': 'https://schema.org',
@@ -40,15 +40,15 @@ export default function ExperimentStructuredData({
     author: {
       '@type': 'Organization',
       name: 'Cynocyte',
-      url: 'https://cynocyte.vercel.app',
-      logo: 'https://cynocyte.vercel.app/logos/cynocyte-long-logo-for-dark-theme.png',
+      url: 'https://cynocyte.pages.dev',
+      logo: 'https://cynocyte.pages.dev/logos/cynocyte-long-logo-for-dark-theme.png',
     },
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.5',
       ratingCount: '100',
     },
-    screenshot: 'https://cynocyte.vercel.app/logos/cynocyte-long-logo-for-dark-theme.png',
+    screenshot: 'https://cynocyte.pages.dev/logos/cynocyte-long-logo-for-dark-theme.png',
     softwareRequirements: {
       '@type': 'SoftwareApplication',
       name: 'Modern Web Browser',

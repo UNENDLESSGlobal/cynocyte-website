@@ -61,14 +61,14 @@ export default function Labs() {
       <SEO
         title="Cynocyte Play Labs — 55 Interactive AI Experiments | Cynocyte"
         description="Explore 55 interactive AI experiments powered by Cynocyte Systems: hand tracking, face detection, pose estimation, music synthesis, and more. Run entirely in your browser."
-        canonicalUrl="https://cynocyte.vercel.app/labs"
-        ogImage="https://cynocyte.vercel.app/logos/cynocyte-long-logo-for-dark-theme.png"
+        canonicalUrl="https://cynocyte.pages.dev/labs"
+        ogImage="https://cynocyte.pages.dev/logos/cynocyte-long-logo-for-dark-theme.png"
         keywords="Cynocyte, Cynocyte Systems, Play Labs, AI experiments, hand tracking, face detection, pose estimation, music synthesis, computer vision, interactive AI"
       />
       <BreadcrumbSchema
         items={[
-          { name: 'Cynocyte', url: 'https://cynocyte.vercel.app' },
-          { name: 'Play Labs', url: 'https://cynocyte.vercel.app/labs' },
+          { name: 'Cynocyte', url: 'https://cynocyte.pages.dev' },
+          { name: 'Play Labs', url: 'https://cynocyte.pages.dev/labs' },
         ]}
       />
       <nav className="sticky top-0 z-50 glass border-b border-[var(--border-color)]">

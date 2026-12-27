@@ -15,11 +15,11 @@ export default function PersonSchema() {
     jobTitle: 'Founder & Developer',
     description:
       'Swarnadeep Mukherjee is the founder and developer of Cynocyte, building intelligent products and experimental AI platforms.',
-    url: 'https://cynocyte.vercel.app/about',
+    url: 'https://cynocyte.pages.dev/about',
     worksFor: {
       '@type': 'Organization',
       name: 'Cynocyte',
-      url: 'https://cynocyte.vercel.app',
+      url: 'https://cynocyte.pages.dev',
     },
     knowsAbout: [
       'Artificial Intelligence',
